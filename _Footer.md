@@ -1,1 +1,0 @@
-Sent SMS without number
